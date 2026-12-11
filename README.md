@@ -1,4 +1,4 @@
-# Responsive Neurostimulator Tour: desktop app downloads
+# RNS patient guide: desktop app downloads
 
 Pick the file for your computer, download it, unzip it and open the app inside.
 
@@ -9,7 +9,7 @@ Pick the file for your computer, download it, unzip it and open the app inside.
 | Mac with Intel processor | [Responsive-Neurostimulator-Tour-darwin-x64.zip](https://github.com/paulearles/rns-tour-downloads/raw/main/Responsive-Neurostimulator-Tour-darwin-x64.zip) |
 | Linux (64-bit) | [Responsive-Neurostimulator-Tour-linux-x64.zip](https://github.com/paulearles/rns-tour-downloads/raw/main/Responsive-Neurostimulator-Tour-linux-x64.zip) |
 
-The app loads the latest tour from https://rns-consult-app.pages.dev/ every time it starts, and falls back to its built-in copy when there is no internet.
+The app (version 1.3.0, the storybook patient guide) loads the latest guide from https://rns-consult-app.pages.dev/ every time it starts, and falls back to its built-in copy when there is no internet.
 
 It is not code-signed yet:
 - **Windows:** if SmartScreen appears, choose "More info", then "Run anyway".
